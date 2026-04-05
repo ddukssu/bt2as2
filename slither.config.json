@@ -1,0 +1,6 @@
+{
+  "filter_paths": "lib/",
+  "detectors_to_exclude": "naming-convention",
+  "solc_remaps": [],
+  "compile_force_framework": "foundry"
+}

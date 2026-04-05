@@ -1,0 +1,12 @@
+{
+  "[solidity]": {
+    "editor.defaultFormatter": "cdetmar.solidity-contracts-formatter",
+    "editor.formatOnSave": false
+  },
+  "solidity.packageDefaultDependenciesContractsDirectory": "src",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  "solidity.remappings": [
+    "forge-std/=lib/forge-std/src/"
+  ],
+  "solidity.compileUsingRemoteVersion": "v0.8.33"
+}
